@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
+# /// script
+# requires-python = ">=3.10"
+# dependencies = []
+# ///
 """Command-line BMI (Body Mass Index) calculator.
 
 Usage:
-    python3 bmi-calculator.py <weight_in_kgs> [height_in_centimeters]
+    uv run bmi-calculator.py <weight_in_kgs> [height_in_centimeters]
 """
 import argparse
 
